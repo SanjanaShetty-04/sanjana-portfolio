@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjana Shetty - Education</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+:root {
+  --primary-color: #0D9488;
+  --secondary-color: #F9FAFB;
+  --accent-color: #F97316;
+  --text-color: #111827;
+  --card-bg: #FFFFFF;
+  --shadow-default: rgba(0,0,0,0.08);
+  --shadow-hover: rgba(0,0,0,0.15);
+  --border-radius: 12px;
+  --icon-bg: rgba(249,115,22,0.15);
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--secondary-color);
+  color: var(--text-color);
+}
+
+/* Header */
+header {
+  background: var(--primary-color);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+header nav a:hover {
+  color: var(--accent-color);
+  transform: scale(1.05);
+}
+
+/* Section title */
+.page-section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--accent-color);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Cards */
+.education-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.education-item {
+  display: flex;
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 12px var(--shadow-default);
+  padding: 0;
+  overflow: hidden;
+
+  /* Zoom-in default state */
+  transform: scale(0.7);
+  opacity: 0;
+}
+
+/* Zoom-in animation when activated */
+.education-item.zoomed {
+  transition: transform 0.5s ease, opacity 0.4s ease;
+  transform: scale(1);
+  opacity: 1;
+}
+
+.education-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  background: var(--icon-bg);
+  color: var(--accent-color);
+  font-size: 1.8rem;
+}
+
+.education-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+.education-info h3 {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: 1.25rem;
+}
+.education-info p {
+  margin: 2px 0;
+  color: #4B5563;
+}
+
+@media(max-width: 600px) {
+  .education-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  .education-icon {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sanjana Shetty</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-section">
+  <h2 class="section-title">Education</h2>
+
+  <div class="education-container">
+
+    <div class="education-item">
+      <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="education-info">
+        <h3>Bachelor of Engineering</h3>
+        <p>CMR Institute of Technology, Bengaluru</p>
+        <p>CGPA: 9.35 (Pursuing, 2027)</p>
+      </div>
+    </div>
+
+    <div class="education-item">
+      <div class="education-icon"><i class="fas fa-user-graduate"></i></div>
+      <div class="education-info">
+        <h3>Pre-University Course – Science</h3>
+        <p>Karkala Jnanasudha PU College, Udupi</p>
+        <p>Percentage: 97.50% (2023)</p>
+      </div>
+    </div>
+
+    <div class="education-item">
+      <div class="education-icon"><i class="fas fa-book"></i></div>
+      <div class="education-info">
+        <h3>SSLC</h3>
+        <p>Sandeepan English Medium School, Nagoor</p>
+        <p>Percentage: 99.04% (2021)</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+$(document).ready(function () {
+    $(".education-item").each(function (index) {
+        $(this).delay(index * 200).queue(function (next) {
+            $(this).addClass("zoomed");
+            next();
+        });
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjana Shetty Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+:root {
+  --primary-color: #0D9488;
+  --secondary-color: #F9FAFB;
+  --accent-color: #FDBA74;
+  --text-color: #111827;
+  --card-bg: #fff;
+  --shadow: rgba(0,0,0,0.1);
+  --hero-bg: #eaedd2 ; 
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--secondary-color);
+  color: var(--text-color);
+}
+a { text-decoration: none; color: var(--primary-color); }
+
+
+header {
+  background: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px var(--shadow);
+}
+header h1 { font-size: 1.8rem; margin: 0; }
+header nav a { color: white; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+header nav a:hover { color: var(--accent-color); transform: scale(1.05); }
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center; 
+  text-align: center;
+  gap: 40px;
+  height:300px;
+  padding: 80px 20px;
+  background: var(--hero-bg);
+  color: rgb(20, 18, 18);
+}
+.hero-text { max-width: 600px; }
+.hero-text h2 { font-size: 2.8rem; margin-bottom: 10px; }
+.hero-text .title { font-size: 1.2rem; margin-bottom: 15px; font-weight: 600; }
+.hero-text .objective { font-size: 1rem; line-height: 1.5; color: #374151; }
+
+.hero-buttons { display: flex; gap: 15px; justify-content: center; margin-top: 25px; }
+.btn-primary { background: var(--accent-color); color: #111827; padding: 10px 20px; border-radius: 25px; font-weight: 600; transition: 0.3s; }
+.btn-primary:hover { background: #f59e48; transform: translateY(-2px); }
+.btn-secondary { background: #fff; color: var(--primary-color); border: 2px solid var(--primary-color); padding: 10px 20px; border-radius: 25px; font-weight: 600; }
+.btn-secondary:hover { background: var(--primary-color); color: white; transform: translateY(-2px); }
+
+.hero-photo {
+  width: 180px; 
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50%;
+}
+
+
+.portfolio-section {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px var(--shadow);
+}
+.portfolio-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  border-bottom: 3px solid var(--accent-color);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.portfolio-section ul { list-style: none; padding-left: 0; }
+.portfolio-section li {
+  margin-bottom: 10px;
+  line-height: 1.4;
+  padding-left: 20px;
+  position: relative;
+}
+.portfolio-section li::before {
+  content: "•";
+  color: var(--primary-color);
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+  font-size: 1.2rem;
+}
+
+
+.biodata-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.biodata-table td {
+  padding: 8px 0;
+  vertical-align: top;
+  font-size: 0.95rem;
+}
+.biodata-table strong {
+  display: inline-block;
+  width: 140px;
+  font-weight: 600;
+}
+
+
+.project-card {
+  padding: 15px;
+  border-left: 4px solid var(--accent-color);
+  margin-bottom: 15px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.project-card strong {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.skills-grid span {
+  background: var(--accent-color);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+
+footer {
+  background: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+footer a { color:white; margin-left:5px; transition:0.3s; }
+footer a:hover { color: var(--accent-color); transform: scale(1.05); }
+
+@media(max-width:768px){
+  .hero { flex-direction: column; }
+  .hero-buttons { flex-wrap: wrap; gap: 10px; }
+  .skills-grid { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sanjana Shetty</h1>
+  <nav>
+    <a href="1CR23CS166resume.pdf" download><i class="fas fa-file-download"></i> Resume</a>
+    <a href="education.html">Education</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="title">Pre-final year Computer Science & Engineering student | Full-Stack Developer | Problem Solver</div>
+    <p class="objective">
+      Pre-final year Computer Science & Engineering student eager to apply skills and project experience in software development and problem-solving. Seeking professional growth and opportunities to contribute to innovative projects.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://github.com/SanjanaShetty-04" target="_blank" class="btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.linkedin.com/in/sanjana-shetty-537977330" target="_blank" class="btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="myphoto.jpg" alt="Sanjana Shetty">
+  </div>
+</section>
+
+
+<section class="portfolio-section" id="contact">
+  <h2>Personal Details</h2>
+  <table class="biodata-table">
+    <tr><td><strong>Address:</strong></td><td>CMR Old Girls Hostel, AECS Layout, Marathahalli, Bengaluru – 560037</td></tr>
+    <tr><td><strong>Mobile:</strong></td><td>+91 7338394725</td></tr>
+    <tr><td><strong>Email:</strong></td><td>sash23cs@cmrit.ac.in / sanjanauppunda@gmail.com</td></tr>
+    <tr><td><strong>Date of Birth:</strong></td><td>04/07/2005</td></tr>
+    <tr><td><strong>Gender:</strong></td><td>Female</td></tr>
+    <tr><td><strong>Nationality:</strong></td><td>Indian</td></tr>
+    <tr><td><strong>Languages:</strong></td><td>English, Kannada, Hindi</td></tr>
+    <tr><td><strong>Hobbies:</strong></td><td>Performing Yakshagana, exploring temples, reading novels</td></tr>
+  </table>
+</section>
+
+
+<section class="portfolio-section" id="education">
+  <h2>Education</h2>
+  <ul>
+    <li>B.E. Computer Science & Engineering | CMRIT, Bengaluru | CGPA: 9.35 (Expected Graduation: 2027)</li>
+    <li>Pre-University – Science | Karkala Jnanasudha College | 97.50% (2023)</li>
+    <li>SSLC | Sandeepan English Medium School | 99.04% (2021)</li>
+  </ul>
+</section>
+
+
+<section class="portfolio-section" id="projects">
+  <h2>Projects</h2>
+  <div class="project-card"><strong>Expense & Budget Tracker Website</strong> Full-stack web app with PHP, MySQL, HTML, CSS, JS. Implemented secure authentication, CRUD functionalities, MySQL triggers/cursors.</div>
+  <div class="project-card"><strong>Chronohub Desktop App</strong> Python desktop utility (PyQt6) with Alarm, Stopwatch, World Clock, Reminders. Integrated wttr.in, pygame, pytz, plyer.</div>
+  <div class="project-card"><strong>Krishna Electricals E-Commerce</strong> Website with registration/login, cart & checkout, admin dashboard with face recognition, PayU integration, MySQL DB.</div>
+</section>
+
+<section class="portfolio-section">
+  <h2>Co-Curricular & Extra-Curricular</h2>
+  <ul>
+    <li>Courses & Certifications: Udemy Full Stack Bootcamp, Accenture Software Engineering Simulation</li>
+    <li>Seminars & Workshops: Data Analytics & Generative AI, Fundamentals of ML & Big Data</li>
+    <li>Hackathons: Smart India Hackathon, National Level Social Hackathon</li>
+    <li>National Service Scheme (NSS): Participated in activities, learned sustainable agriculture</li>
+    <li>Hobbies: Performing Yakshagana, exploring temples, reading novels</li>
+  </ul>
+</section>
+
+<footer>
+  <p>&copy; 2025 Sanjana Shetty |
+    <a href="https://github.com/SanjanaShetty-04"><i class="fab fa-github"></i> GitHub</a> |
+    <a href="https://www.linkedin.com/in/sanjana-shetty-537977330"><i class="fab fa-linkedin"></i> LinkedIn</a>
+  </p>
+</footer>
+
+<script>
+$(document).ready(function(){
+  $('.hero-text, .hero-photo').css('opacity',0).delay(200).animate({opacity:1},800);
+});
+</script>
+
+</body>
+</html>

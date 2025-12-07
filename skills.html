@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjana Shetty - Skills</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+:root {
+  --primary-color: #0D9488;
+  --secondary-color: #F9FAFB;
+  --accent-color: #FDBA74;
+  --text-color: #111827;
+  --card-bg: #FFFFFF;
+  --shadow-default: rgba(0,0,0,0.08);
+  --shadow-hover: rgba(0,0,0,0.15);
+  --border-radius: 14px;
+  --chip-bg: #FFE8D1;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--secondary-color);
+  color: var(--text-color);
+}
+
+/* Header */
+header {
+  background: var(--primary-color);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+header nav a:hover {
+  color: var(--accent-color);
+}
+
+
+.page-section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+}
+
+.skills-category {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  margin-bottom: 30px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+  transform: scale(0.7);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+.skills-category.zoomed {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.skills-category h3 {
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary-color);
+  margin-bottom: 12px;
+}
+
+.tech-inline {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.tech-inline span {
+  background: var(--chip-bg);
+  padding: 6px 14px;
+  border-radius: 18px;
+  margin-right: 6px;
+  display: inline-block;
+  border: 1px solid #fdc08b;
+  color: #8a4b00;
+}
+
+.skills-category ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.skills-category ul li {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sanjana Shetty</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-section">
+  <h2 class="section-title">Skills</h2>
+
+  <!-- Programming Languages -->
+  <div class="skills-category">
+    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+    <div class="tech-inline">
+      <span>Python</span><span>C</span><span>Java</span><span>PHP</span>
+    </div>
+    <ul>
+      <li>Proficient in writing optimized and modular code</li>
+      <li>Strong OOP understanding</li>
+      <li>Comfortable with backend logic and automation</li>
+    </ul>
+  </div>
+
+  <!-- Web Development -->
+  <div class="skills-category">
+    <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+    <div class="tech-inline">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React Native</span>
+    </div>
+    <ul>
+      <li>Skilled in responsive UI development</li>
+      <li>Experience with interactive components</li>
+      <li>Clean and user-friendly layout design</li>
+    </ul>
+  </div>
+
+  <!-- Databases -->
+  <div class="skills-category">
+    <h3><i class="fas fa-database"></i> Databases</h3>
+    <div class="tech-inline">
+      <span>MySQL</span><span>MongoDB</span><span>Firebase</span>
+    </div>
+    <ul>
+      <li>MySQL for relational databases</li>
+      <li>MongoDB for NoSQL document storage</li>
+      <li>Firebase for real-time cloud applications</li>
+    </ul>
+  </div>
+
+  <!-- Tools & IDEs -->
+  <div class="skills-category">
+    <h3><i class="fas fa-desktop"></i> Tools & IDEs</h3>
+    <div class="tech-inline">
+      <span>VS Code</span><span>Eclipse</span><span>PyCharm</span><span>Git</span>
+    </div>
+    <ul>
+      <li>Version control using Git & GitHub</li>
+      <li>Efficient debugging and testing</li>
+      <li>Experience with workflow automation</li>
+    </ul>
+  </div>
+
+  <!-- Operating Systems -->
+  <div class="skills-category">
+    <h3><i class="fas fa-server"></i> Operating Systems</h3>
+    <div class="tech-inline">
+      <span>Windows</span><span>Ubuntu</span><span>Linux</span>
+    </div>
+    <ul>
+      <li>Command-line proficiency</li>
+      <li>Basic deployment & shell operations</li>
+      <li>Understanding of system-level processes</li>
+    </ul>
+  </div>
+
+</section>
+
+<script>
+$(document).ready(function () {
+    $(".skills-category").each(function (index) {
+        $(this).delay(index * 200).queue(function (next) {
+            $(this).addClass("zoomed");
+            next();
+        });
+    });
+});
+</script>
+
+</body>
+</html>
